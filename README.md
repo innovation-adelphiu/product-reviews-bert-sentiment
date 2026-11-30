@@ -1,6 +1,6 @@
 # Amazon Reviews Sentiment Analysis Notebook  
 
-This Jupyter notebook demonstrates how to fine‑tune a **DistilBERT** model on a subset of the Amazon Reviews dataset to perform binary sentiment classification (positive vs. negative). It walks you through data loading, preprocessing, model training, and inference.
+This Jupyter notebook demonstrates how to fine‑tune a **DistilBERT** model on a subset of Amazon reviews to perform binary sentiment classification (positive vs. negative). It walks you through data loading, preprocessing, model training, and inference.
 
 ---
 
